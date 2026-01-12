@@ -1,0 +1,36 @@
+{
+  "name": "project_m",
+  "version": "1.0.0",
+  "description": "backend for project management application",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "backend",
+    "project",
+    "management",
+    "node"
+  ],
+  "author": "syed ahmed",
+  "license": "ISC",
+  "devDependencies": {
+    "nodemon": "^3.1.10",
+    "prettier": "3.6.2"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "express-validator": "^7.3.1",
+    "jsonwebtoken": "^9.0.2",
+    "mailgen": "^2.0.31",
+    "mongoose": "^8.18.3",
+    "nodemailer": "^7.0.9"
+  }
+}
